@@ -707,10 +707,11 @@
         Base {
             display-name = "Base";
             bindings = <
-&mt TAB Q         &kp W  &kp E         &kp R      &kp T  &kp NUMBER_1  &kp NUMBER_5  &kp Y  &kp U              &kp I          &kp O            &kp P
-&mt LEFT_SHIFT A  &kp S  &kp D         &kp F      &kp G  &kp NUMBER_2  &kp NUMBER_6  &kp H  &mt RIGHT_SHIFT J  &mt RCTRL K    &mt RIGHT_ALT L  &kp SQT
-&mt LCTRL Z       &kp X  &kp C         &kp V      &kp B  &kp NUMBER_3  &kp NUMBER_7  &kp N  &kp M              &kp COMMA      &kp PERIOD       &kp SLASH
-                         &lt 3 ESCAPE  &kp ENTER  &mo 2  &kp NUMBER_4  &kp NUMBER_8  &mo 3  &kp SPACE          &kp BACKSPACE
+&mt TAB Q         &kp W  &kp E         &kp R      &kp T  &mo 2          &kp NUMBER_5  &kp Y  &kp U              &kp I          &kp O            &kp P
+&mt LEFT_SHIFT A  &kp S  &kp D         &kp F      &kp G  &trans         &kp NUMBER_6  &kp H  &mt RIGHT_SHIFT J  &mt RCTRL K    &mt RIGHT_ALT L  &kp SQT
+&mt LCTRL Z       &kp X  &kp C         &kp V      &kp B  &Switch_macro  &kp NUMBER_7  &kp N  &kp M              &kp COMMA      &kp PERIOD       &kp SLASH
+                         &lt 3 ESCAPE  &kp ENTER  &mo 2  &trans         &kp NUMBER_8  &mo 3  &kp SPACE          &kp BACKSPACE
+
             >;
 
             sensor-bindings = <&inc_dec_kp A B &inc_dec_kp DOWN UP &inc_dec_kp RIGHT LEFT &inc_dec_kp BACKSPACE DELETE &inc_dec_kp I J &inc_dec_kp UP DOWN &inc_dec_kp DOWN UP &inc_dec_kp BACKSPACE DELETE>;
