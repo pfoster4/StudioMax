@@ -21,7 +21,7 @@
 include:
 
   - board: seeeduino_xiao_ble
-    shield: studiomax_left nice_view_adapter nice_view #updated entry
+    shield: studiomax_left nice_view_adapter my_nice_view #updated entry
 
 ## To build with ZMK Studio support, uncomment the following block
 ## by removing the leading '#' from each line.
