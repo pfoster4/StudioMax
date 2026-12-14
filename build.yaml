@@ -33,7 +33,7 @@ include:
 #    artifact-name: studiomax_left_with_studio
 
   - board: seeeduino_xiao_ble
-    shield: studiomax_right nice_view_adapter nice_view_gem #updated entry
+    shield: studiomax_right nice_view_adapter my_nice_view #updated entry
 
   - board: seeeduino_xiao_ble
     shield: settings_reset
