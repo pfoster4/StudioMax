@@ -13,10 +13,6 @@ manifest:
       remote: zmkfirmware
       import: app/west.yml
 
-    - name: nice-view-gem
-      remote: m165437
-      revision: v0.3.0
-
     - name: my-nice-view
       url: https://github.com/pfoster4/My_Nice_View
       revision: main
