@@ -22,6 +22,11 @@ include:
 
   - board: seeeduino_xiao_ble
     shield: studiomax_left nice_view_adapter my_nice_view #updated entry
+    cmake-args: >-
+      -DCONFIG_BT_EXT_ADV=y
+      -DCONFIG_BT_EXT_ADV_MAX_ADV_SET=2
+      -DCONFIG_BT_CTLR_ADV_EXT=y
+      -DCONFIG_BT_CTLR_ADV_SET=2
 
 ## To build with ZMK Studio support, uncomment the following block
 ## by removing the leading '#' from each line.
