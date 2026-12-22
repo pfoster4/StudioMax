@@ -33,7 +33,7 @@ jobs:
       - name: Compile serial test
         run: |
           arduino-cli compile --fqbn "$BOARD_FQBN" \
-            --output-dir build/nrf54l15 dashboard/SerialTest
+            --output-dir build/nrf54l15 dashboard/DashboardLink
           ls -lh build/nrf54l15
 
       - name: Upload firmware
