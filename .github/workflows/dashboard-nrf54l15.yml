@@ -1,0 +1,44 @@
+name: Build XIAO nRF54L15 Dashboard
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    env:
+      BOARD_INDEX: https://raw.githubusercontent.com/lolren/nrf54-arduino-core/main/package_nrf54l15clean_index.json
+      BOARD_CORE: nrf54l15clean:nrf54l15clean@1.0.24
+      BOARD_FQBN: nrf54l15clean:nrf54l15clean:xiao_nrf54l15
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: "1.6.0"
+
+      - name: Install pinned board package
+        run: |
+          arduino-cli core update-index --additional-urls "$BOARD_INDEX"
+          arduino-cli core install "$BOARD_CORE" --additional-urls "$BOARD_INDEX"
+
+      - name: Compile serial test
+        run: |
+          arduino-cli compile --fqbn "$BOARD_FQBN" \
+            --output-dir build/nrf54l15 dashboard/SerialTest
+          ls -lh build/nrf54l15
+
+      - name: Upload firmware
+        uses: actions/upload-artifact@v7
+        with:
+          name: studiomax-nrf54l15-serial-test
+          path: build/nrf54l15/*.hex
+          if-no-files-found: error
